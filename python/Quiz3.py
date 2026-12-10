@@ -13,7 +13,7 @@ even = ["even" if x % 2 == 0 else "odd" for x in number]
 print(even[9])
 
 a2 = [1, 2]
-a2.extend([[3, 4]])
+a2.extend([3, 4])
 print(len(a2))
 
 A = [[0]] * 2
@@ -36,3 +36,7 @@ d = {"x": 50, "y": 100}
 
 for i in d:
     print(d[i])
+
+a12 = 10
+b12 = 10
+print(a12 is b12)
